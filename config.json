@@ -1,5 +1,4 @@
 {
-    "_profile_name": "rồng  wall x2",
     "attack_side": "Random",
     "deploy_delay": 3,
     "return_home_delay": 30,
@@ -487,5 +486,6 @@
             "enabled": true,
             "tag": "Main Army"
         }
-    ]
+    ],
+    "_profile_name": "rồng  wall x2"
 }

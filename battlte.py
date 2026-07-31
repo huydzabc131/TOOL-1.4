@@ -104,7 +104,7 @@ def run_once(bot, config, thread):
 
         while True:
 
-            if not sleep_interruptible(thread, 4):
+            if not sleep_interruptible(thread, 6):
                 return False
 
             resources = read_resources(bot.device)
@@ -131,8 +131,6 @@ def run_once(bot, config, thread):
                 print("Không bấm được Find Next")
                 return False
 
-            if not sleep_interruptible(thread, 3):
-                return False
     swipe(bot.device,775,544,770,120,300)
 
     raw_actions = config.get("deploy_actions", [])
